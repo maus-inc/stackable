@@ -8,6 +8,8 @@ Raw copies of every `npx skills` output requested in the initial brief are prese
 | vercel-labs/skills — find-skills | [[find-skills.txt]] |
 | mattpocock/skills — wayfinder | [[wayfinder.txt]] |
 | neeeophytee/finding-unknowns-skills — interview-me | [[interview-me.txt]] |
+| cursor/plugins — unslop | [[unslop.txt]] |
+| emilkowalski/skills — emil-design-eng | [[emil-design-eng.txt]] |
 | Skill discovery searches | `find-*.txt` in this directory |
 
 ## Applied operating rules
