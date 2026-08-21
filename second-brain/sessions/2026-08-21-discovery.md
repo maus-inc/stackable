@@ -19,6 +19,15 @@
 - **Data boundary:** structured metadata and bounded failure excerpts, with full logs left in GitHub by default.
 - **Initial CI adapters:** GitHub Actions, CircleCI, and Buildkite.
 
+## Interface interview record
+
+- Three equal top-level workspaces: PRs, Organization, and AI Studio.
+- Keyboard image request was withdrawn.
+- AI Studio uses a staged Review Canvas with a deep, one-question-at-a-time requirements interview.
+- Validate generated workflows statically, then require an adversarial AI review against the directive; do not require preview runs.
+- Propose—not automatically apply—a revert after an applied change regresses.
+- The PR report must include next action, pipeline map, and health/risk information; its exact hierarchy is still open.
+
 ## Next action
 
-Begin the interface discussion by choosing the dashboard’s primary daily-use view.
+Choose the report’s hierarchy so all three signals remain scannable rather than competing.

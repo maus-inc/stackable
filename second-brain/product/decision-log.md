@@ -19,6 +19,10 @@
 - **2026-08-21 — Keyboard visual:** withdrawn; do not include a keyboard image in the product UI.
 - **2026-08-21 — Organization authorization:** use four roles—Owner, Admin, Member, and scoped Agent—with policies enforced consistently across web and CLI.
 - **2026-08-21 — Agent interface:** ship a CLI/API and a first-class MCP server in v1.
+- **2026-08-21 — AI authoring flow:** use a staged Review Canvas—intent, repository-aware interview, plan/assumptions, diff, validation, explicit apply, and audit record. The interview must probe deeply in the same one-question-at-a-time style used for product discovery.
+- **2026-08-21 — AI workflow validation:** use provider-aware static validation plus a second, adversarial AI review that checks the proposed change against the user's directive and deliberately hunts for omissions, unsafe assumptions, and likely issues. Do not require a preview run in v1.
+- **2026-08-21 — Direct-write rollback:** detect regressions and propose an authorized revert; do not automatically revert or merely observe.
+- **2026-08-21 — PR report hierarchy:** show one clear next action first, then the pipeline/state map, then health or risk context.
 
 ## Open decisions
 
