@@ -15,6 +15,7 @@ A validated, implementation-ready MVP specification for Stackable: a GitHub-nati
 
 - [[product/decision-log]]: Stackable is positioned around CI maintainability rather than managed runner infrastructure.
 - [[product/decision-log]]: v1 covers the three connected pillars together—PR health, AI CI/CD authoring, and organization management—on GitHub.com.
+- [[product/decision-log]]: v1 also includes CircleCI and Buildkite adapters, deterministic live PR-status SVGs, GitHub App/OAuth/CLI/MCP identity, scoped direct writes, and Inngest-driven asynchronous work.
 
 ## Frontier
 
