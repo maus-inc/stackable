@@ -12,12 +12,12 @@
 - **2026-08-21 — GitHub boundary:** support GitHub.com in v1; defer GitHub Enterprise Server compatibility.
 - **2026-08-21 — AI change authority:** authorized users and agents may directly apply CI/CD changes in v1.
 - **2026-08-21 — Direct-write policy:** organization administrators select the branches Stackable may modify directly. The policy must be visible, auditable, and enforceable in both web and CLI flows.
+- **2026-08-21 — Identity:** use a GitHub App for organization/repository access, GitHub OAuth for people, and device-flow/scoped API tokens for CLI users and agents.
 
 ## Open decisions
 
 - The first repository type and workflow to optimize for.
-- GitHub App-only, OAuth, GitHub Enterprise, and other SCM support boundaries.
-- Whether the first report is check-run, PR comment, dashboard, CLI, or a deliberately small combination.
-- Whether AI may propose, commit, open PRs, or only draft CI/CD changes.
+- GitHub App-only versus additional OAuth needs and other SCM support boundaries.
+- The PR report's exact update/reposition algorithm. Direction: a Check Run plus a canonical report that is kept as the latest PR comment. Repost on material CI lifecycle changes or an explicit refresh; edit in place for smaller changes.
 - Tenancy, organization roles, retention, and security model.
 - Real-time update model and operational limits.

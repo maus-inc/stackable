@@ -18,7 +18,7 @@ A validated, implementation-ready MVP specification for Stackable: a GitHub-nati
 
 ## Frontier
 
-- **Grilling — define GitHub integration boundary and deployment target.** This determines authentication, permissions, event delivery, tenancy, data residency, and the CLI login model.
+- **Grilling — define operational data boundary and deployment target.** GitHub.com, the GitHub App, OAuth, and CLI device/token identity are selected; determine what CI/log data Stackable stores, for how long, and where.
 - **Grilling — define the v1 cross-pillar contract.** PR health, AI CI/CD authoring, and organization views will all ship in v1; determine the smallest dependable depth for each.
 
 ## Not yet specified
