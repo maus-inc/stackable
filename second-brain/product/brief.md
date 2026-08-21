@@ -24,6 +24,6 @@ Stackable is a CI maintainability platform and CLI for teams using GitHub Action
 - Treat Watermelon as the first source for UI components, layouts, interactions, and animations. The brief also names ReactBits, Aceternity UI, and Shoogle as sources to investigate. Do not hand-roll components before source suitability is verified.
 - The request mentions a `Design.md` skill/reference, but no such file exists in the checkout yet.
 
-## Conflict / clarification to resolve
+## Generated PR-status visualization
 
-The brief asks for a customizable SVG state visualization while also rejecting “SVG slop.” Interpret this as permitting purposeful data visualization, not decorative or faux-device SVG art, unless the product owner says otherwise.
+Stackable must generate a functional, deterministic, code-rendered status visualization for use alongside GitHub comments. It should update from API-backed current state, selected CI platform, and related GitHub context. SVG is acceptable as an output format because it is generated from verified state, styled intentionally, and serves operational information; it must never be AI-generated decorative art.
