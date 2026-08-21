@@ -14,7 +14,11 @@
 - **MVP workflow answer:** “all” — the product owner considers PR health, AI workflow authoring, and organization CI management a connected product direction. The first public release must contain all three at useful initial depth.
 - **GitHub boundary:** GitHub.com only in v1.
 - **AI authority:** direct writes are required; organization administrators select writable branches.
+- **PR report:** use a Check Run and one canonical report, keeping the report last in the PR conversation; repost on material lifecycle changes or explicit refresh and edit minor state in place.
+- **Identity:** GitHub App + GitHub OAuth + CLI device/scoped-token login.
+- **Data boundary:** structured metadata and bounded failure excerpts, with full logs left in GitHub by default.
+- **Initial CI adapters:** GitHub Actions, CircleCI, and Buildkite.
 
 ## Next action
 
-Specify the canonical pull-request report/update contract.
+Begin the interface discussion by choosing the dashboard’s primary daily-use view.
