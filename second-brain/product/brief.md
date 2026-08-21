@@ -18,7 +18,7 @@ Stackable is a CI maintainability platform and CLI for teams using GitHub Action
 
 - Palette: purple, onyx, silver, and black.
 - Fonts: Geist and Satoshi.
-- Use a realistic keyboard image for dashboard/product visuals; no synthetic SVG keyboard approximation.
+- ~~Use a realistic keyboard image for dashboard/product visuals; no synthetic SVG keyboard approximation.~~ Withdrawn by the product owner on 2026-08-21; do not include a keyboard image.
 - Do not use Lucide. Prefer Iconoir icons.
 - Use plain, precise, non-generic user-facing language; review UI copy with an unslop-oriented pass.
 - Treat Watermelon as the first source for UI components, layouts, interactions, and animations. The brief also names ReactBits, Aceternity UI, and Shoogle as sources to investigate. Do not hand-roll components before source suitability is verified.

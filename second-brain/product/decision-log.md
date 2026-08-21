@@ -16,6 +16,9 @@
 - **2026-08-21 — CI data boundary:** retain structured CI metadata and bounded failure excerpts by default; link to GitHub for complete logs. Do not ingest full logs by default.
 - **2026-08-21 — CI provider scope:** Stackable supports GitHub Actions, CircleCI, and Buildkite from day one, while GitHub.com remains the source-control boundary.
 - **2026-08-21 — Dashboard direction:** expose PR command-center work, organization health, and AI workflow creation as three equal top-level workspaces.
+- **2026-08-21 — Keyboard visual:** withdrawn; do not include a keyboard image in the product UI.
+- **2026-08-21 — Organization authorization:** use four roles—Owner, Admin, Member, and scoped Agent—with policies enforced consistently across web and CLI.
+- **2026-08-21 — Agent interface:** ship a CLI/API and a first-class MCP server in v1.
 
 ## Open decisions
 
