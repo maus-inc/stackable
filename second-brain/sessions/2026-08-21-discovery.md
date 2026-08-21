@@ -8,6 +8,13 @@
 - Confirmed the repository has no `Design.md` at the requested name during initial inspection.
 - Ran skill discovery queries for minimalist design, unslop writing, product marketing, code review, CI/CD GitHub Actions, and Emil Kowalski. The CLI returned no direct exact matches; raw outputs are preserved in [[skills/index]].
 
+## Interview record
+
+- **Initial audience:** small GitHub Actions teams plus individual developers/coding agents.
+- **MVP workflow answer:** “all” — the product owner considers PR health, AI workflow authoring, and organization CI management a connected product direction. The first public release must contain all three at useful initial depth.
+- **GitHub boundary:** GitHub.com only in v1.
+- **AI authority:** direct writes are required; organization administrators select writable branches.
+
 ## Next action
 
-Continue the interview with the highest-blast-radius question: choose Stackable's initial customer and first outcome.
+Specify the canonical pull-request report/update contract.

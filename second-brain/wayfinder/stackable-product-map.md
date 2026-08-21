@@ -14,10 +14,12 @@ A validated, implementation-ready MVP specification for Stackable: a GitHub-nati
 ## Decisions so far
 
 - [[product/decision-log]]: Stackable is positioned around CI maintainability rather than managed runner infrastructure.
+- [[product/decision-log]]: v1 covers the three connected pillars together—PR health, AI CI/CD authoring, and organization management—on GitHub.com.
 
 ## Frontier
 
-- **Grilling — define the initial user and narrow MVP outcome.** This has the largest effect on authentication, data model, GitHub permissions, onboarding, UI, and CLI design.
+- **Grilling — define GitHub integration boundary and deployment target.** This determines authentication, permissions, event delivery, tenancy, data residency, and the CLI login model.
+- **Grilling — define the v1 cross-pillar contract.** PR health, AI CI/CD authoring, and organization views will all ship in v1; determine the smallest dependable depth for each.
 
 ## Not yet specified
 
